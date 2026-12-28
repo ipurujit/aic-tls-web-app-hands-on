@@ -26,11 +26,11 @@ cd securewebapp
 ```
 
 ### Install Root Certificate
-**Important**: Install `scripts/rootCA.crt` in your system's trust store.
+**Important**: Install `scripts/output/root/tls-demo-rootCA.crt` in your system's trust store.
 
 **Windows**: Import to "Trusted Root Certification Authorities"  
 **macOS**: Double-click and add to "System" keychain  
-**Linux**: `sudo cp scripts/rootCA.crt /usr/local/share/ca-certificates/ && sudo update-ca-certificates`
+**Linux**: `sudo cp scripts/output/root/tls-demo-rootCA.crt /usr/local/share/ca-certificates/tls-demo-rootCA.crt && sudo update-ca-certificates`
 
 ### 5. Run the Application
 ```bash
