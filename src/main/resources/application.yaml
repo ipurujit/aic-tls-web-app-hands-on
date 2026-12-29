@@ -5,7 +5,13 @@ spring:
 server:
   port: 8443 # Can be any port, usually 443 for HTTPS
   ssl:
+    protocol: TLS
+    enabled-protocols: TLSv1.3
     key-store: classpath:keys/fullchain.p12 # Contains both the intermediate CA and server certificates
     key-store-password: "$SERVER_SSL_KEY_STORE_PASSWORD" # The 'export' password used when generating the PKCS12 file
     key-store-type: PKCS12
     key-alias: server # Defined using -name arg while generating the certificate
+
+# Custom property to set the hybrid PQC cipher group
+tls:
+  cipher-group: "X25519MLKEM768"
